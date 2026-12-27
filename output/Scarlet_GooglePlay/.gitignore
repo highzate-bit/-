@@ -1,0 +1,10 @@
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/
+android/local.properties
+game/.godot/
+*.p12
+*.jks
+*.keystore
+*.dpapi

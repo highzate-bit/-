@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="216" viewBox="-1 -13 27 27">
+ <!-- One folded pinion. The leading edge sweeps back into two clipped tips. -->
+ <path d="M.7 -3.7 L7.8 -8.5 L13.7 -10.3 L19.5 -4.4 L24.9 11.6 L16.4 3.25 L17.2 6.2 L10.2 1.7 L7.2 1.9 L3.2 5.3Z" fill="#faf6e7" stroke="#091d23" stroke-linejoin="round" stroke-width="1.5"/>
+ <path d="M1.1 -3 L13.4 -9.7 L9.6 -2.2 L4.3 1.1Z" fill="#e8e4d2"/>
+ <path d="M13.4 -9.7 L16 -2.8 L23.7 9.7 L19.2 -4.2Z" fill="#fffbef"/>
+ <path d="M13.4 -9.7 L9.6 -2.2 L23.7 9.7Z" fill="#98b7b4"/>
+ <path d="M9.6 -2.2 L16.5 5.3 L10.2 1.7 L5.2 1Z" fill="#74969a"/>
+ <path d="M13.4 -9.7 L11.8 -3.7 L17.4 .6 L9.6 -2.2Z" fill="#fcf7e8"/>
+ <path d="M22.7 8.8 L13.3 -2.4 L16.8 -.9Z M10.1 -2.3 L16.1 5.7 L14.1 2 L20.9 7.3Z" fill="#173a42"/>
+ <path d="M1.8 -2.6 L9.6 -2.2 L4.5 -.3 L7.5 1.3 L2.8 4.4Z" fill="#21454e"/>
+ <path d="M4.3 -5.7 L10.6 -8.9 L8.6 -6.25 L4.6 -3.7Z" fill="#c8513b"/>
+ <path d="M3.4 -1.5 L9.4 -2.35 L13.55 -9.75 M9.55 -2.4 L21.5 7.8" fill="none" stroke="#1a343a" stroke-width=".52"/>
+</svg>

@@ -1,0 +1,18 @@
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies { classpath 'com.android.tools.build:gradle:8.10.1' }
+}
+allprojects {
+    repositories {
+        // Optional offline cache of the official Maven Central Android library.
+        if (System.getenv('SCARLET_GODOT_CACHE')) {
+            maven {
+                url = uri(System.getenv('SCARLET_GODOT_CACHE'))
+                content { includeGroup 'org.godotengine' }
+                metadataSources { mavenPom(); artifact(); ignoreGradleMetadataRedirection() }
+            }
+        }
+        google()
+        mavenCentral()
+    }
+}

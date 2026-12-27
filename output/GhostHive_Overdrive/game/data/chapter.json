@@ -1,0 +1,1578 @@
+{
+  "edition": "full_campaign_arcade_premium",
+  "missions": [
+    {
+      "id": "M01",
+      "source_stage": "1-1",
+      "name": "风暴跑道",
+      "scene_mood": "拂晓跑道",
+      "signature": "分段训练：先拖动，再用自动射击，最后主动点亮信标。",
+      "chapter": 1,
+      "campaign_slots": 2,
+      "duration_s": 48,
+      "free_loan_models": [
+        "MR-01"
+      ],
+      "opponent_models": [
+        "EA-01",
+        "EG-05"
+      ],
+      "escort_enabled": false,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "起飞",
+          "start_s": 0,
+          "end_s": 15,
+          "objective": "gate",
+          "required": 2,
+          "opportunities": 5,
+          "direction": "沿白色双线拖动穿过教学门；首次擦碰只亮护盾提示。"
+        },
+        {
+          "id": 2,
+          "name": "守住航道",
+          "start_s": 15,
+          "end_s": 32,
+          "objective": "clear",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "红色三角从屏顶进入；对齐后自动射击。"
+        },
+        {
+          "id": 3,
+          "name": "跑道亮灯",
+          "start_s": 32,
+          "end_s": 48,
+          "objective": "beacon",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "收集三枚青色菱形信标，点亮跑道尽头的灯。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M02",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "MR-01"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M01",
+        "absolute_gameplay_time_s": 22,
+        "normalized_x": 0.26,
+        "display_seconds": 4,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 150,
+      "tag": "启航 / 滑行门",
+      "code": "RUNWAY",
+      "color": "#8ee8c7",
+      "brief": "穿过跑道门，清除标靶，把三枚信标带到终点。"
+    },
+    {
+      "id": "M02",
+      "source_stage": "1-2",
+      "name": "泥泞长龙",
+      "scene_mood": "清晨泥路",
+      "signature": "观察车灯在雾里排成的 S 弯，穿过缺口而不是追着每辆车打。",
+      "chapter": 1,
+      "campaign_slots": 2,
+      "duration_s": 54,
+      "free_loan_models": [
+        "MR-01"
+      ],
+      "opponent_models": [
+        "EG-07",
+        "EG-01",
+        "EA-01"
+      ],
+      "escort_enabled": false,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "辨路",
+          "start_s": 0,
+          "end_s": 17,
+          "objective": "gate",
+          "required": 2,
+          "opportunities": 4,
+          "direction": "信标先画出弯道，黄白双线提示可通行空间。"
+        },
+        {
+          "id": 2,
+          "name": "穿行",
+          "start_s": 17,
+          "end_s": 35,
+          "objective": "gate",
+          "required": 3,
+          "opportunities": 5,
+          "direction": "泥浪横移一格后停顿；下一行必留与当前相邻的出口。"
+        },
+        {
+          "id": 3,
+          "name": "送回队标",
+          "start_s": 35,
+          "end_s": 54,
+          "objective": "beacon",
+          "required": 3,
+          "opportunities": 5,
+          "direction": "在三个路段各择一枚信标；额外信标是补救机会。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M03",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "FW-02"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M02",
+        "absolute_gameplay_time_s": 25,
+        "normalized_x": 0.72,
+        "display_seconds": 4,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 160,
+      "tag": "陆地 / 连续变线",
+      "code": "MUDLINE",
+      "color": "#f0c38e",
+      "brief": "预读下一道泥路缺口；连续横移后，还要回收到队标。"
+    },
+    {
+      "id": "M03",
+      "source_stage": "1-3",
+      "name": "孤岛灯塔",
+      "scene_mood": "正午海湾",
+      "signature": "为护送艇带回三束灯火，灯亮一圈，小艇才跨过下一道礁环。",
+      "chapter": 1,
+      "campaign_slots": 2,
+      "duration_s": 60,
+      "free_loan_models": [
+        "FW-02",
+        "USV-01"
+      ],
+      "opponent_models": [
+        "EA-01",
+        "EN-01"
+      ],
+      "escort_enabled": true,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "escort_integrity_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "接艇",
+          "start_s": 0,
+          "end_s": 17,
+          "objective": "gate",
+          "required": 2,
+          "opportunities": 4,
+          "direction": "穿过两个青白环，小艇进入镜头；灯塔由灰色变为轮廓。"
+        },
+        {
+          "id": 2,
+          "name": "接力点灯",
+          "start_s": 17,
+          "end_s": 40,
+          "objective": "light",
+          "required": 2,
+          "opportunities": 4,
+          "direction": "取青色信标，靠近领航艇交付，共点亮两盏灯。"
+        },
+        {
+          "id": 3,
+          "name": "送到泊位",
+          "start_s": 40,
+          "end_s": 60,
+          "objective": "escort_gate",
+          "required": 2,
+          "opportunities": 4,
+          "direction": "拦下带红色叉号的波次，让护送艇以非零耐久穿过两道航标。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M04",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "USV-01"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M03",
+        "absolute_gameplay_time_s": 27,
+        "normalized_x": 0.25,
+        "display_seconds": 4,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 180,
+      "tag": "海岸 / 护送交付",
+      "code": "LIGHTHOUSE",
+      "color": "#83e3e8",
+      "brief": "带上信标回到伴航艇旁点灯，最后保护它到达泊位。"
+    },
+    {
+      "id": "M04",
+      "source_stage": "1-4",
+      "name": "黑夜蜂潮",
+      "scene_mood": "午夜电网",
+      "signature": "轮廓扫过夜空，把暗处蜂群显成空心三角；高对比模式始终保留边界。",
+      "chapter": 1,
+      "campaign_slots": 2,
+      "duration_s": 60,
+      "free_loan_models": [
+        "FW-02",
+        "EXP-04"
+      ],
+      "opponent_models": [
+        "EA-01",
+        "ES-01"
+      ],
+      "escort_enabled": true,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "escort_integrity_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "追踪光标",
+          "start_s": 0,
+          "end_s": 18,
+          "objective": "beacon",
+          "required": 3,
+          "opportunities": 5,
+          "direction": "青色信标沿电网闪动；显示的虚线不会被夜雾盖住。"
+        },
+        {
+          "id": 2,
+          "name": "照明守夜",
+          "start_s": 18,
+          "end_s": 39,
+          "objective": "clear",
+          "required": 4,
+          "opportunities": 6,
+          "direction": "先显影后推进的蜂群有足够预警；脉冲可一次照出整列。"
+        },
+        {
+          "id": 3,
+          "name": "最后一班",
+          "start_s": 39,
+          "end_s": 60,
+          "objective": "escort_gate",
+          "required": 2,
+          "opportunities": 4,
+          "direction": "随护卫目标移动，拦住带叉标的蜂群，使两座变电节点点亮。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M05",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "EXP-04"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M04",
+        "absolute_gameplay_time_s": 27,
+        "normalized_x": 0.73,
+        "display_seconds": 4,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 180,
+      "tag": "夜间 / 显影守护",
+      "code": "AFTERDARK",
+      "color": "#bba4ff",
+      "brief": "在扫描线里辨认蜂群，用自动火力与脉冲守住夜航节点。"
+    },
+    {
+      "id": "M05",
+      "source_stage": "1-5",
+      "name": "黑浪沉舰",
+      "scene_mood": "暮色黑曜海",
+      "signature": "两槽完成空海接力：看懂舰影、给支援艇传能，再让整片海面亮起来。",
+      "chapter": 1,
+      "campaign_slots": 2,
+      "duration_s": 72,
+      "free_loan_models": [
+        "FW-04",
+        "USV-02"
+      ],
+      "opponent_models": [
+        "EN-02",
+        "EN-01",
+        "EA-01"
+      ],
+      "escort_enabled": false,
+      "boss_actor": "EN-02",
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "云上读阵",
+          "start_s": 0,
+          "end_s": 19,
+          "objective": "beacon",
+          "required": 3,
+          "opportunities": 5,
+          "direction": "收集空中青色信标；旗舰以不遮挡弹线的影子入场。"
+        },
+        {
+          "id": 2,
+          "name": "浪间接力",
+          "start_s": 19,
+          "end_s": 42,
+          "objective": "handoff",
+          "required": 2,
+          "opportunities": 4,
+          "direction": "将信标带进接力圈，停留片刻传能；完成两次。"
+        },
+        {
+          "id": 3,
+          "name": "熄灭潮环",
+          "start_s": 42,
+          "end_s": 72,
+          "objective": "boss_seal",
+          "required": 3,
+          "opportunities": 5,
+          "direction": "旗舰依次亮出三重几何光环；每轮预警后对准发光标记，自动射击也能解除。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M06",
+        "award": {
+          "type": "formation_slot",
+          "slot_count": 3
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M05",
+        "absolute_gameplay_time_s": 29,
+        "normalized_x": 0.27,
+        "display_seconds": 4,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 220,
+      "tag": "旗舰 / 海空接力",
+      "code": "BLACKWAVE",
+      "color": "#ffa48a",
+      "brief": "先收能量，在接力圈停留传能，再对准旗舰的三枚潮环。"
+    },
+    {
+      "id": "M06",
+      "source_stage": "2-1",
+      "name": "雷霆突破",
+      "scene_mood": "秋日铁道",
+      "signature": "第一次自由三槽编成；从左侧宽隧道护送队友，或走短线抢先亮灯。",
+      "chapter": 2,
+      "campaign_slots": 3,
+      "duration_s": 114,
+      "free_loan_models": [
+        "MR-03",
+        "FW-05"
+      ],
+      "opponent_models": [
+        "EG-07",
+        "EG-02"
+      ],
+      "escort_enabled": true,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "escort_integrity_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "集结",
+          "start_s": 0,
+          "end_s": 34,
+          "objective": "beacon",
+          "required": 3,
+          "opportunities": 5,
+          "direction": "在两组交叉灯带之间选择一条收集路。"
+        },
+        {
+          "id": 2,
+          "name": "跟车",
+          "start_s": 34,
+          "end_s": 78,
+          "objective": "escort_gate",
+          "required": 3,
+          "opportunities": 5,
+          "direction": "让列车通过同步门；当红叉波逼近，可发脉冲护航。"
+        },
+        {
+          "id": 3,
+          "name": "冲线",
+          "start_s": 78,
+          "end_s": 114,
+          "objective": "gate",
+          "required": 4,
+          "opportunities": 6,
+          "direction": "列车鸣笛后依次点亮进站门，宽门与窄门同算。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M07",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "MR-03"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M06",
+        "absolute_gameplay_time_s": 55,
+        "normalized_x": 0.71,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 165,
+      "tag": "铁道 / 接应",
+      "code": "RAILHEAD",
+      "color": "#dda96a",
+      "brief": "先收轨旁信标，拦住逼近列车的威胁，再依次穿门冲线。"
+    },
+    {
+      "id": "M07",
+      "source_stage": "2-2",
+      "name": "断桥之晨",
+      "scene_mood": "黎明悬桥",
+      "signature": "一座桥分上下两层：上层扫过条纹门，下层把拾得的信标接到下一段。",
+      "chapter": 2,
+      "campaign_slots": 3,
+      "duration_s": 170,
+      "free_loan_models": [
+        "FW-04",
+        "USV-01"
+      ],
+      "opponent_models": [
+        "EN-01",
+        "ES-01"
+      ],
+      "escort_enabled": false,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "辨潮",
+          "start_s": 0,
+          "end_s": 50,
+          "objective": "gate",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "桥拱落影不伤人，只有画有三角尖齿的门算障碍。"
+        },
+        {
+          "id": 2,
+          "name": "两岸接力",
+          "start_s": 50,
+          "end_s": 120,
+          "objective": "handoff",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "桥灯在两岸交替，任一编队都能向水面支援圈送能。"
+        },
+        {
+          "id": 3,
+          "name": "跨过晨雾",
+          "start_s": 120,
+          "end_s": 170,
+          "objective": "beacon",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "最后桥面露出两个安全分叉，任一路都可收齐。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M08",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "USV-02"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M07",
+        "absolute_gameplay_time_s": 85,
+        "normalized_x": 0.25,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 170,
+      "tag": "悬桥 / 接力",
+      "code": "DAYBREAK",
+      "color": "#cfb686",
+      "brief": "先穿断桥旗门，把能量交给接力艇，再追回桥尾信标。"
+    },
+    {
+      "id": "M08",
+      "source_stage": "2-3",
+      "name": "焦土废墟",
+      "scene_mood": "阴天盐矿城",
+      "signature": "回声脉冲能提前分清真假路标，懒得用技能也能等真正的门亮起。",
+      "chapter": 2,
+      "campaign_slots": 3,
+      "duration_s": 170,
+      "free_loan_models": [
+        "MR-02"
+      ],
+      "opponent_models": [
+        "EG-04",
+        "ES-02"
+      ],
+      "escort_enabled": false,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "听回响",
+          "start_s": 0,
+          "end_s": 50,
+          "objective": "gate",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "实门有双轮廓；假门在预告时就带断线。"
+        },
+        {
+          "id": 2,
+          "name": "横移与等待",
+          "start_s": 50,
+          "end_s": 115,
+          "objective": "beacon",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "三个横移柜台遮住信标阴影；信标本体始终在最前层。"
+        },
+        {
+          "id": 3,
+          "name": "恢复导航",
+          "start_s": 115,
+          "end_s": 170,
+          "objective": "light",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "把收来的三枚信标交给街口的中继光圈，再打开出口。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M09",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "MR-02"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M08",
+        "absolute_gameplay_time_s": 82,
+        "normalized_x": 0.74,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 170,
+      "tag": "盐城 / 识路",
+      "code": "SALTWORKS",
+      "color": "#bcb59a",
+      "brief": "穿过盐地真门，拾回废墟信标，再送回灯火。"
+    },
+    {
+      "id": "M09",
+      "source_stage": "2-4",
+      "name": "钢铁防线",
+      "scene_mood": "黄昏防线",
+      "signature": "连锁计分关；同色、同形标靶相继点亮后，引发一次横贯屏幕的连击。",
+      "chapter": 2,
+      "campaign_slots": 3,
+      "duration_s": 175,
+      "free_loan_models": [
+        "EXP-02",
+        "FW-05"
+      ],
+      "opponent_models": [
+        "EG-01",
+        "EG-02",
+        "EA-01"
+      ],
+      "escort_enabled": false,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "暖手",
+          "start_s": 0,
+          "end_s": 45,
+          "objective": "clear",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "两组孤立标靶预演连锁顺序。"
+        },
+        {
+          "id": 2,
+          "name": "连锁节拍",
+          "start_s": 45,
+          "end_s": 120,
+          "objective": "chain",
+          "required": 4,
+          "opportunities": 9,
+          "direction": "在两秒内连续清除两个相同形状发光标靶，计一次连锁。"
+        },
+        {
+          "id": 3,
+          "name": "落日收尾",
+          "start_s": 120,
+          "end_s": 175,
+          "objective": "clear",
+          "required": 5,
+          "opportunities": 10,
+          "direction": "优先打亮标可快速收尾，不要求最大连击或付费增益。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M10",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "EXP-02"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M09",
+        "absolute_gameplay_time_s": 82,
+        "normalized_x": 0.28,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 175,
+      "tag": "防线 / 连锁",
+      "code": "IRONBELT",
+      "color": "#eb996e",
+      "brief": "击破带标目标，再连续命中相同标记，最后扫清防线。"
+    },
+    {
+      "id": "M10",
+      "source_stage": "2-5",
+      "name": "天空母巢",
+      "scene_mood": "雷暴云海",
+      "signature": "空中母机像一座移动舞台，环形、扇形、双翼开合三套节拍交替登场。",
+      "chapter": 2,
+      "campaign_slots": 3,
+      "duration_s": 225,
+      "free_loan_models": [
+        "FW-02",
+        "FW-05"
+      ],
+      "opponent_models": [
+        "BOSS-01",
+        "EA-01"
+      ],
+      "escort_enabled": false,
+      "boss_actor": "BOSS-01",
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "穿过云卷",
+          "start_s": 0,
+          "end_s": 60,
+          "objective": "gate",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "云层退开后显示空心环，依次穿过间隙。"
+        },
+        {
+          "id": 2,
+          "name": "收束蜂群",
+          "start_s": 60,
+          "end_s": 130,
+          "objective": "clear",
+          "required": 6,
+          "opportunities": 12,
+          "direction": "母机放出分组蜂群，留在扇形边缘即可持续清群。"
+        },
+        {
+          "id": 3,
+          "name": "母巢休眠",
+          "start_s": 130,
+          "end_s": 225,
+          "objective": "boss_seal",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "识别左右交替亮起的四枚翼印；全亮时母机退入云层。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M11",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "FW-05"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M10",
+        "absolute_gameplay_time_s": 95,
+        "normalized_x": 0.72,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 225,
+      "tag": "云海 / 母机",
+      "code": "CLOUDHIVE",
+      "color": "#aea7f6",
+      "brief": "穿过云门，打掉标靶，再瞄准空中母巢的封印。"
+    },
+    {
+      "id": "M11",
+      "source_stage": "3-1",
+      "name": "暗港狼群",
+      "scene_mood": "午夜黑礁港",
+      "signature": "暗港以灯塔和波纹显示节拍，玩家可贴近节拍跟随，也可走更宽但更长的航线。",
+      "chapter": 3,
+      "campaign_slots": 3,
+      "duration_s": 180,
+      "free_loan_models": [
+        "USV-02",
+        "MR-01"
+      ],
+      "opponent_models": [
+        "EN-01",
+        "ES-01"
+      ],
+      "escort_enabled": false,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "进港",
+          "start_s": 0,
+          "end_s": 55,
+          "objective": "gate",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "探照灯用条纹表现；安全水路始终同时用轮廓标出。"
+        },
+        {
+          "id": 2,
+          "name": "跟灯走",
+          "start_s": 55,
+          "end_s": 120,
+          "objective": "beacon",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "沿两条灯影分支之一拾取信标；潜航涟漪只影响表现。"
+        },
+        {
+          "id": 3,
+          "name": "返航接力",
+          "start_s": 120,
+          "end_s": 180,
+          "objective": "handoff",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "将信标电荷送到漂移支援灯圈，于出口会合。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M12",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "USV-03"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M11",
+        "absolute_gameplay_time_s": 87,
+        "normalized_x": 0.26,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 180,
+      "tag": "暗港 / 传灯",
+      "code": "NIGHTPORT",
+      "color": "#8abedb",
+      "brief": "穿暗港航门，收集港标，再向支援艇交付能量。"
+    },
+    {
+      "id": "M12",
+      "source_stage": "3-2",
+      "name": "海上生命线",
+      "scene_mood": "阴云补给航线",
+      "signature": "护送编队会分成左右两支，同一时刻只有带叉标的一侧需要处理。",
+      "chapter": 3,
+      "campaign_slots": 3,
+      "duration_s": 190,
+      "free_loan_models": [
+        "USV-03",
+        "FW-02"
+      ],
+      "opponent_models": [
+        "EN-01",
+        "EA-01"
+      ],
+      "escort_enabled": true,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "escort_integrity_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "会船",
+          "start_s": 0,
+          "end_s": 50,
+          "objective": "beacon",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "收集信标，让船队旗标依次亮起。"
+        },
+        {
+          "id": 2,
+          "name": "双侧值班",
+          "start_s": 50,
+          "end_s": 130,
+          "objective": "escort_gate",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "在标有白圈的一侧就位，化解向同一侧移动的护航波。"
+        },
+        {
+          "id": 3,
+          "name": "重合航线",
+          "start_s": 130,
+          "end_s": 190,
+          "objective": "handoff",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "向交会处三次传能，协助两支船队合流。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M13",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "FW-03"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M12",
+        "absolute_gameplay_time_s": 90,
+        "normalized_x": 0.74,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 190,
+      "tag": "补给 / 护航",
+      "code": "LIFELINE",
+      "color": "#7ec5cf",
+      "brief": "收回海标，优先拦截带叉威胁，最后把能量交回护航艇。"
+    },
+    {
+      "id": "M13",
+      "source_stage": "3-3",
+      "name": "烈焰炼塔",
+      "scene_mood": "橘红工业区",
+      "signature": "故意放松的一关：玩家连起同形积木，背景灯塔逐层亮起，评分不要求零失误。",
+      "chapter": 3,
+      "campaign_slots": 3,
+      "duration_s": 165,
+      "free_loan_models": [
+        "MR-03",
+        "EXP-02"
+      ],
+      "opponent_models": [
+        "EG-07",
+        "ES-02"
+      ],
+      "escort_enabled": false,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "积木练习",
+          "start_s": 0,
+          "end_s": 50,
+          "objective": "clear",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "暖色积木层逐排呈现，纯装饰层不计碰撞。"
+        },
+        {
+          "id": 2,
+          "name": "连锁工坊",
+          "start_s": 50,
+          "end_s": 120,
+          "objective": "chain",
+          "required": 4,
+          "opportunities": 9,
+          "direction": "打出同形连锁，让远景烟囱一座接一座亮灯。"
+        },
+        {
+          "id": 3,
+          "name": "收束火花",
+          "start_s": 120,
+          "end_s": 165,
+          "objective": "beacon",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "宽路回收青色余辉，两条路线共用计数。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M14",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "MR-04"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M13",
+        "absolute_gameplay_time_s": 85,
+        "normalized_x": 0.27,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 165,
+      "tag": "炼塔 / 连锁",
+      "code": "FURNACE",
+      "color": "#f8aa77",
+      "brief": "清靶后依次连起同形标记，最后收集炼塔信标。"
+    },
+    {
+      "id": "M14",
+      "source_stage": "3-4",
+      "name": "蛛网猎鹰",
+      "scene_mood": "晨雾旧机场",
+      "signature": "先给藏在云纹里的目标描边，后半段反过来追逐先前辨认过的符号。",
+      "chapter": 3,
+      "campaign_slots": 3,
+      "duration_s": 180,
+      "free_loan_models": [
+        "FW-03",
+        "MR-04"
+      ],
+      "opponent_models": [
+        "EG-04",
+        "EA-01",
+        "EG-05"
+      ],
+      "escort_enabled": false,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "辨符",
+          "start_s": 0,
+          "end_s": 50,
+          "objective": "beacon",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "三组候选目标先展示真实图形，再以外轮廓重现。"
+        },
+        {
+          "id": 2,
+          "name": "追踪猎鹰",
+          "start_s": 50,
+          "end_s": 120,
+          "objective": "clear",
+          "required": 5,
+          "opportunities": 10,
+          "direction": "只有带菱形标记的无人目标记数；错误目标不扣分。"
+        },
+        {
+          "id": 3,
+          "name": "回归航路",
+          "start_s": 120,
+          "end_s": 180,
+          "objective": "gate",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "四道连续变化的飞行门在相邻车道交替出现。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M15",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "MR-05"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M14",
+        "absolute_gameplay_time_s": 85,
+        "normalized_x": 0.73,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 180,
+      "tag": "机场 / 辨形",
+      "code": "WEBFIELD",
+      "color": "#b6d89d",
+      "brief": "收齐雾中信标，击破标靶，再连续穿门。"
+    },
+    {
+      "id": "M15",
+      "source_stage": "3-5",
+      "name": "巨兽沉没",
+      "scene_mood": "风暴海湾",
+      "signature": "三体母舰分出三条明亮航道；玩家选航道接力，再按不同轮廓依次解除三个光印。",
+      "chapter": 3,
+      "campaign_slots": 3,
+      "duration_s": 230,
+      "free_loan_models": [
+        "USV-03",
+        "FW-04"
+      ],
+      "opponent_models": [
+        "BOSS-02",
+        "EN-01",
+        "EA-01"
+      ],
+      "escort_enabled": false,
+      "boss_actor": "BOSS-02",
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "风暴外缘",
+          "start_s": 0,
+          "end_s": 60,
+          "objective": "gate",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "看白色波峰提前量；第一轮只列一条需要避开的水道。"
+        },
+        {
+          "id": 2,
+          "name": "三航带",
+          "start_s": 60,
+          "end_s": 140,
+          "objective": "handoff",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "把电荷从空中线带到水面支援圈，三条航带提供不同收集位置。"
+        },
+        {
+          "id": 3,
+          "name": "潮汐终拍",
+          "start_s": 140,
+          "end_s": 230,
+          "objective": "boss_seal",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "依次解除三角、方块、圆形光印；最后支援艇同步亮灯。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M16",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "EXP-03"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M15",
+        "absolute_gameplay_time_s": 100,
+        "normalized_x": 0.25,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 230,
+      "tag": "海湾 / 母舰",
+      "code": "TRIMARAN",
+      "color": "#89b7e9",
+      "brief": "穿过潮门，先交付能量，再对准三体母舰的封印。"
+    },
+    {
+      "id": "M16",
+      "source_stage": "4-1",
+      "name": "越境奇兵",
+      "scene_mood": "初冬雪原",
+      "signature": "章间缓和关；每架设一处接力塔，雪地就多一条可选的亮色导航线。",
+      "chapter": 4,
+      "campaign_slots": 3,
+      "duration_s": 160,
+      "free_loan_models": [
+        "MR-05",
+        "FW-04"
+      ],
+      "opponent_models": [
+        "EG-05",
+        "ES-01"
+      ],
+      "escort_enabled": false,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "雪地入场",
+          "start_s": 0,
+          "end_s": 45,
+          "objective": "beacon",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "沿两排灯旗进入雪原，不设突袭。"
+        },
+        {
+          "id": 2,
+          "name": "架设接力塔",
+          "start_s": 45,
+          "end_s": 110,
+          "objective": "light",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "拾取并放入附近信标座，永久照亮本段路径。"
+        },
+        {
+          "id": 3,
+          "name": "沿光飞行",
+          "start_s": 110,
+          "end_s": 160,
+          "objective": "gate",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "选择宽门安全通过，窄门只给额外得分。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M17",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "EXP-01"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M16",
+        "absolute_gameplay_time_s": 77,
+        "normalized_x": 0.71,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 160,
+      "tag": "雪原 / 布塔",
+      "code": "SNOWWARD",
+      "color": "#b4dfdc",
+      "brief": "收集雪原信标、送回灯火，再沿雪道穿门。"
+    },
+    {
+      "id": "M17",
+      "source_stage": "4-2",
+      "name": "撕裂铁穹",
+      "scene_mood": "暮冬光廊",
+      "signature": "上下交错的三道透明光幕只投一种形状的影子，观察提前给出的轮廓寻找连通路线。",
+      "chapter": 4,
+      "campaign_slots": 3,
+      "duration_s": 185,
+      "free_loan_models": [
+        "FW-03",
+        "MR-05"
+      ],
+      "opponent_models": [
+        "EG-03",
+        "EG-04"
+      ],
+      "escort_enabled": false,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "读幕",
+          "start_s": 0,
+          "end_s": 55,
+          "objective": "gate",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "先演示慢速光幕横移，安全边缘用双白线描出。"
+        },
+        {
+          "id": 2,
+          "name": "影子走廊",
+          "start_s": 55,
+          "end_s": 120,
+          "objective": "gate",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "同形缺口连续两道，第三道延迟半拍。"
+        },
+        {
+          "id": 3,
+          "name": "点亮穹顶",
+          "start_s": 120,
+          "end_s": 185,
+          "objective": "light",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "用收来的青色信标点亮天棚出口。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M18",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "FW-01"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M17",
+        "absolute_gameplay_time_s": 87,
+        "normalized_x": 0.28,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 185,
+      "tag": "光廊 / 穿门",
+      "code": "IRONVEIL",
+      "color": "#c0acd6",
+      "brief": "连续两段预读光门，最后回到交付圈点灯。"
+    },
+    {
+      "id": "M18",
+      "source_stage": "4-3",
+      "name": "兵工熔炉",
+      "scene_mood": "雪夜工坊",
+      "signature": "车间与露天工坊交替卷入屏幕，狭窄时瞄准单列，开阔时编队清群。",
+      "chapter": 4,
+      "campaign_slots": 3,
+      "duration_s": 185,
+      "free_loan_models": [
+        "MR-03",
+        "FW-05"
+      ],
+      "opponent_models": [
+        "ES-02",
+        "EA-01",
+        "EG-02"
+      ],
+      "escort_enabled": false,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "工坊入口",
+          "start_s": 0,
+          "end_s": 55,
+          "objective": "gate",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "传送带在同一时间只关闭一个可见缺口。"
+        },
+        {
+          "id": 2,
+          "name": "模板流水线",
+          "start_s": 55,
+          "end_s": 125,
+          "objective": "chain",
+          "required": 4,
+          "opportunities": 9,
+          "direction": "在交错的齿轮与方块模板之间识别同形组合。"
+        },
+        {
+          "id": 3,
+          "name": "露天收尾",
+          "start_s": 125,
+          "end_s": 185,
+          "objective": "clear",
+          "required": 6,
+          "opportunities": 12,
+          "direction": "编队自动射击处理宽屏蜂群，回声脉冲可守住侧翼。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M19",
+        "award": {
+          "type": "profile_badge",
+          "id": "cosmetic_forge_badge"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M18",
+        "absolute_gameplay_time_s": 90,
+        "normalized_x": 0.74,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 185,
+      "tag": "工坊 / 编队",
+      "code": "FORGE",
+      "color": "#dea19a",
+      "brief": "穿过工坊门，追踪同形标记，最后击破标靶。"
+    },
+    {
+      "id": "M19",
+      "source_stage": "4-4",
+      "name": "绝望之壁",
+      "scene_mood": "风雪双层运河",
+      "signature": "镜头同时展示桥面与运河两个进度标，支援艇与空中编队轮流为护航目标开灯。",
+      "chapter": 4,
+      "campaign_slots": 3,
+      "duration_s": 200,
+      "free_loan_models": [
+        "USV-04",
+        "FW-04"
+      ],
+      "opponent_models": [
+        "EN-01",
+        "EG-01",
+        "ES-02"
+      ],
+      "escort_enabled": true,
+      "boss_actor": null,
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "escort_integrity_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "进运河",
+          "start_s": 0,
+          "end_s": 55,
+          "objective": "escort_gate",
+          "required": 2,
+          "opportunities": 4,
+          "direction": "跟随引导艇穿过两道闸；护航目标的耐久用三颗菱形显示。"
+        },
+        {
+          "id": 2,
+          "name": "双层传能",
+          "start_s": 55,
+          "end_s": 135,
+          "objective": "handoff",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "桥面与水面的接力窗轮流亮起，送能一回合只需站进对应圈。"
+        },
+        {
+          "id": 3,
+          "name": "开闸",
+          "start_s": 135,
+          "end_s": 200,
+          "objective": "light",
+          "required": 3,
+          "opportunities": 6,
+          "direction": "收集信标送入出口的三个灯座；全亮时编队会合。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": "M20",
+        "award": {
+          "type": "permanent_hangar_unlock",
+          "model": "USV-04"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M19",
+        "absolute_gameplay_time_s": 95,
+        "normalized_x": 0.26,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 200,
+      "tag": "运河 / 换班",
+      "code": "LOCKWALL",
+      "color": "#a9bfd8",
+      "brief": "先拦截护航威胁，再交付能量，最后为运河点灯。"
+    },
+    {
+      "id": "M20",
+      "source_stage": "4-5",
+      "name": "猩红终章",
+      "scene_mood": "暴雪钟楼广场",
+      "signature": "前三章学过的轮廓门、灯火接力、节拍封印组成终局；用既有模块搭成猩红钟楼，不另造第三个母舰模型。",
+      "chapter": 4,
+      "campaign_slots": 3,
+      "duration_s": 235,
+      "free_loan_models": [
+        "FW-04",
+        "EXP-04"
+      ],
+      "opponent_models": [
+        "ES-01",
+        "ES-02",
+        "EG-01",
+        "EA-01"
+      ],
+      "escort_enabled": false,
+      "boss_actor": "assembled_citadel",
+      "win": "all_phase_quotas_met_and_alive",
+      "lose": [
+        "player_hull_zero",
+        "phase_quota_not_met_at_end"
+      ],
+      "phases": [
+        {
+          "id": 1,
+          "name": "广场列阵",
+          "start_s": 0,
+          "end_s": 65,
+          "objective": "gate",
+          "required": 5,
+          "opportunities": 10,
+          "direction": "越过由方阵投影形成的安全门，回声提示下一个形状。"
+        },
+        {
+          "id": 2,
+          "name": "中央灯序",
+          "start_s": 65,
+          "end_s": 140,
+          "objective": "light",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "将四枚信标交给中央环路；中继与弹线用不同形状区分。"
+        },
+        {
+          "id": 3,
+          "name": "钟楼归零",
+          "start_s": 140,
+          "end_s": 235,
+          "objective": "boss_seal",
+          "required": 4,
+          "opportunities": 8,
+          "direction": "钟面依次打开四枚光印，最终印熄灭后立即结算并开放尾声。"
+        }
+      ],
+      "first_clear": {
+        "next_mission": null,
+        "award": {
+          "type": "epilogue",
+          "id": "ghost_hive_end"
+        }
+      },
+      "optional_flight_seal": {
+        "id": "seal_M20",
+        "absolute_gameplay_time_s": 102,
+        "normalized_x": 0.72,
+        "display_seconds": 6,
+        "required_for_clear": false,
+        "counts_as_beacon": false
+      },
+      "original_duration_s": 235,
+      "tag": "钟楼 / 终幕",
+      "code": "CITADEL",
+      "color": "#e9a0a9",
+      "brief": "穿终局旗门、送回灯火，再解除猩红钟楼的封印。"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "首都保卫与黑海惊雷",
+      "mission_count": 5
+    },
+    {
+      "id": 2,
+      "title": "战线反推与无人绞肉",
+      "mission_count": 5
+    },
+    {
+      "id": 3,
+      "title": "破锁深蓝与千里纵深",
+      "mission_count": 5
+    },
+    {
+      "id": 4,
+      "title": "跨境反攻与猩红终章",
+      "mission_count": 5
+    }
+  ]
+}

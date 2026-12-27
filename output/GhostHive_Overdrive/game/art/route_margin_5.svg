@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="384" viewBox="0 0 180 384">
+<g transform="translate(4 82) scale(1 1)">
+<path fill="#293e50" d="M-4 2l6-6 22 17 10 17-11 0-23-15z"/>
+<path fill="#706665" d="M-4-2l6-5 23 19 8 15-12-3L-2 8z"/>
+<path fill="#393f48" d="M-3-1l4-3 21 18 7 11-9-4L-2 6z"/>
+<path fill="#968476" d="M-3-3l4-4 23 19 6 11-8-10L1-5z"/>
+<path fill="#7a675e" d="M0 6l17 11 8 4 3 3-8-3L0 8z"/>
+<path fill="#847369" d="M6 1l2 1-4 6-2-1z"/>
+<path fill="#847369" d="M11 5l2 1-4 6-2-1z"/>
+<path fill="#847369" d="M16 9l2 1-4 6-2-1z"/>
+<path fill="#847369" d="M21 13l2 1-4 6-2-1z"/>
+<path fill="#5b7182" d="M-2 15l12 8 3 0 7 5-9-3L0 18z M22 29l8 2 5-1-4 2-8-1z"/>
+</g>
+<g transform="translate(177 277) scale(-1 1)">
+<path fill="#293e50" d="M-4 2l6-6 22 17 10 17-11 0-23-15z"/>
+<path fill="#706665" d="M-4-2l6-5 23 19 8 15-12-3L-2 8z"/>
+<path fill="#393f48" d="M-3-1l4-3 21 18 7 11-9-4L-2 6z"/>
+<path fill="#968476" d="M-3-3l4-4 23 19 6 11-8-10L1-5z"/>
+<path fill="#7a675e" d="M0 6l17 11 8 4 3 3-8-3L0 8z"/>
+<path fill="#847369" d="M6 1l2 1-4 6-2-1z"/>
+<path fill="#847369" d="M11 5l2 1-4 6-2-1z"/>
+<path fill="#847369" d="M16 9l2 1-4 6-2-1z"/>
+<path fill="#847369" d="M21 13l2 1-4 6-2-1z"/>
+<path fill="#5b7182" d="M-2 15l12 8 3 0 7 5-9-3L0 18z M22 29l8 2 5-1-4 2-8-1z"/>
+</g>
+<g transform="translate(0 73) scale(1 1)">
+<path fill="#526778" d="M-4 2l7-1 8 3h10l7-2 4 1-9 4H11L3 4h-7z"/>
+<path fill="#89969f" d="M-4 2l8-1 9 2h10l7-2-4 3-13 1-10-2-7 1z"/>
+</g>
+<g transform="translate(177 268) scale(-1 1)">
+<path fill="#526778" d="M-4 2l7-1 8 3h10l7-2 4 1-9 4H11L3 4h-7z"/>
+<path fill="#89969f" d="M-4 2l8-1 9 2h10l7-2-4 3-13 1-10-2-7 1z"/>
+</g>
+<g transform="translate(11 154) scale(1 1)">
+<path fill="#526778" d="M-4 2l7-1 8 3h10l7-2 4 1-9 4H11L3 4h-7z"/>
+<path fill="#89969f" d="M-4 2l8-1 9 2h10l7-2-4 3-13 1-10-2-7 1z"/>
+</g>
+<g transform="translate(174 41) scale(-1 1)">
+<path fill="#526778" d="M-4 2l7-1 8 3h10l7-2 4 1-9 4H11L3 4h-7z"/>
+<path fill="#89969f" d="M-4 2l8-1 9 2h10l7-2-4 3-13 1-10-2-7 1z"/>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "FW-04",
+    "source": "res://assets/models/vehicles/fw_04_recon_strike_ucav.glb",
+    "sha256": "6ebe3fb300aefad8858fe282e6e7fca67377a199f5246f6568647ca9841b03db"
+  },
+  {
+    "id": "FW-02",
+    "source": "res://assets/models/vehicles/fw_02_airburst_interceptor.glb",
+    "sha256": "9309a2bbaf7b0c51489c86e34332a88e6fd60810aaf27612f25afd9c25744c92"
+  },
+  {
+    "id": "MR-01",
+    "source": "res://assets/models/vehicles/mr_01_light_fpv.glb",
+    "sha256": "c69634c8fce6bef4a0f7ca88e7643a583c2a89e4649bdb66039746ffde3ed193"
+  },
+  {
+    "id": "USV-01",
+    "source": "res://assets/models/vehicles/usv_01_strike_usv.glb",
+    "sha256": "adc7ef0de748781c47d4e9db3fbd96cc3d20e9785924919e94ab6a9831c1c58f"
+  },
+  {
+    "id": "USV-02",
+    "source": "res://assets/models/vehicles/usv_02_semisub_torpedo_usv.glb",
+    "sha256": "ba7a0b22eb798ae28b08c069cead1bf711f07d1b839f8eeb43fcb2ceb6a3046c"
+  },
+  {
+    "id": "EXP-04",
+    "source": "res://assets/models/vehicles/exp_04_laser_interceptor.glb",
+    "sha256": "40bbb402e2155095a6e36a1d47beb8c3d39d10885cd9155e96b699e4f5f90c33"
+  },
+  {
+    "id": "EN-02",
+    "source": "res://assets/models/enemies/EN-02_guided_missile_destroyer.glb",
+    "sha256": "40c192e55f86f9b91dc75b957534592f661faaebe3a6cc0850e9da29b0af4b03"
+  },
+  {
+    "id": "EA-01",
+    "source": "res://assets/models/enemies/EA-01_swarm_kamikaze_drone.glb",
+    "sha256": "542b5cf66fcd5e295641522f39020c64da7f27edcd8c37825c310bcd8f8cd7ea"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "appid": "",
+  "projectname": "绯月蝶舞",
+  "description": "驾驭纸燕或星槎，穿越水墨山河，在层层弹幕中挑战二十关。",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "minified": true
+  },
+  "compileType": "game"
+}

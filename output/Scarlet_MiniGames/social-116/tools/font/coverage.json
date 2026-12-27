@@ -1,0 +1,35 @@
+{
+  "count": 44,
+  "required": 1141,
+  "total": 1227,
+  "sources": [
+    {
+      "file": "NotoSansSC-VF.ttf",
+      "sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a",
+      "weight": 500
+    },
+    {
+      "file": "NotoSerifSC-VF.ttf",
+      "sha256": "a4aed9985a5916fbf6690456f8732a9fccd517938e353165d4142b4f11a39280",
+      "weight": 700
+    }
+  ],
+  "subsets": [
+    {
+      "file": "ScarletSans.ttf",
+      "size": 312040,
+      "sha256": "03230465b5d838ea3773224ac06eec218a57ac448fee80628e6f6d63002eb9f1",
+      "mapped": 1228,
+      "missing": 0,
+      "empty": 0
+    },
+    {
+      "file": "ScarletSerif.ttf",
+      "size": 422044,
+      "sha256": "b9a98f1e04c94a4cd61c918a9360cfa721d0d5fe75646bba0f622d1cfd9222d1",
+      "mapped": 1228,
+      "missing": 0,
+      "empty": 0
+    }
+  ]
+}

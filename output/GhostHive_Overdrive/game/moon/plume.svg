@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="176" viewBox="-3 0 6 22">
+ <defs><linearGradient id="barb" x1="0" x2="0" y1="0" y2="1">
+  <stop stop-color="#f9fff0"/><stop offset=".45" stop-color="#c0e8df"/><stop offset="1" stop-color="#83b6b5" stop-opacity=".08"/>
+ </linearGradient></defs>
+ <path d="M.1 0 Q3.7 6 1.9 9.3 L.5 10.9 L1.6 10.55 L0 19.8 L-2.2 12 L-1.1 12.85 L-2.3 10 Q-2.9 6 .1 0" fill="url(#barb)"/>
+ <path d="M.1 0 L-.6 10.5 L0 22 L.35 8.1Z" fill="#e6fff4"/>
+ <path d="M.35 8.1 L1.9 5.7 L.38 9.4 L.1 18Z" fill="#79a9a7"/>
+</svg>

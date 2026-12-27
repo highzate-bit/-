@@ -1,0 +1,2 @@
+绯月蝶舞 1.15.1 · 免费下载，激励广告，无内购。
+Android Play Assets 只负责导出游戏资源，不能直接作为商店成品。请在相邻 GooglePlay 目录运行 build-play.ps1。正式签名、隐私链接、AdMob ID 和商店设置参见 GooglePlay/发布清单.md。Windows 不含广告 SDK。

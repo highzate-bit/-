@@ -1,0 +1,30 @@
+config_version=5
+
+[application]
+config/icon="res://seal.svg"
+config/name="绯月蝶舞"
+config/description="水墨弹幕 · 二十关旅程"
+config/version="1.16.0"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.3","GL Compatibility")
+boot_splash/bg_color=Color(0.047,0.11,0.14,1)
+boot_splash/show_image=false
+
+[display]
+window/size/viewport_width=360
+window/size/viewport_height=640
+window/size/window_width_override=504
+window/size/window_height_override=896
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation=1
+
+[input_devices]
+pointing/emulate_mouse_from_touch=true
+pointing/emulate_touch_from_mouse=false
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.047,0.11,0.14,1)

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="128" viewBox="0 0 128 32">
+<!-- 四珍 · painted at 4x, one padded cell per pickup; the dark contours are part of the drawing. -->
+<defs>
+  <linearGradient id="silk" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#ffb26d"/><stop offset=".48" stop-color="#ef7442"/><stop offset="1" stop-color="#ad3e30"/>
+  </linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2=".15" y2="1">
+    <stop stop-color="#fff3c8"/><stop offset=".55" stop-color="#f3ce85"/><stop offset="1" stop-color="#b9803f"/>
+  </linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2=".85" y2=".6">
+    <stop stop-color="#e0f7ec"/><stop offset=".5" stop-color="#83c7ce"/><stop offset="1" stop-color="#396785"/>
+  </linearGradient>
+  <linearGradient id="jade" x1=".15" y1="0" x2=".83" y2=".9">
+    <stop stop-color="#e2f3cf"/><stop offset=".46" stop-color="#8fd3a0"/><stop offset="1" stop-color="#368270"/>
+  </linearGradient>
+</defs>
+<!-- 绛灯：挑檐、朱绢、焰芯和垂穗 -->
+<g stroke-linejoin="round" stroke-linecap="round">
+  <path fill="#d05a3e" stroke="#112427" stroke-width="1.5" d="M14 22H18L17 25L18.6 30L16 29.2L13.1 30.1L15 25Z"/>
+  <path fill="#ffd989" d="M15.6 24H16.4L16.45 28.9L15.5 29.2Z"/>
+  <path fill="#532f27" stroke="#0b2122" stroke-width="2.4" d="M14.3 4.3Q15.9-.7 17.7 4.3L23 8L26.7 6.6L25 10L24 18L21.4 21L21.8 23H10.2L10.6 21L8 18L7 10L5.3 6.6L9 8Z"/>
+  <path fill="#edbc76" d="M13.8 4.6L16 1.8L18.2 4.6L23.6 8.3L26.7 6.5L25.2 10.4H6.8L5.3 6.5L8.4 8.3Z"/>
+  <path fill="#173434" d="M16 4L22.7 8.3H9.3Z"/>
+  <path fill="none" stroke="#fff1c9" stroke-width="1.05" d="M6.3 7.7L8.5 9.1H23.5L25.7 7.7M16 3.8V6.6"/>
+  <path fill="url(#silk)" stroke="#f2c584" stroke-width=".9" d="M7.9 10L12 8.8H20L24.1 10L23.4 18.4L19.7 21.2H12.3L8.6 18.4Z"/>
+  <path fill="#a03d2b" d="M8.2 10.4L11.5 9.4L11.4 20L8.9 18ZM20.5 9.4L23.8 10.4L23 18.1L20.6 20Z"/>
+  <path fill="none" stroke="#fed083" stroke-width=".95" d="M11.9 9.2L12.3 20.8M20.1 9.2L19.7 20.8M10 22.2H22"/>
+  <path fill="#fff4c9" d="M16.1 10.1C16.7 13.3 20 14.3 18.8 17.3Q18.1 19.1 16.4 19.1C17.7 17.5 16.9 16.1 15.7 15.4Q15.9 17 14.7 18.6C11.4 16.3 15.6 13.6 16.1 10.1Z"/>
+  <path fill="#efb869" d="M14 23.2L16 22L18 23.2L16 25.7Z"/>
+</g>
+<!-- 金扇：折骨、烟山与赭色扇坠 -->
+<g transform="translate(32 0)" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M16 20Q17 25 20.7 25.2L24.8 28.7L18.6 28.1L19.7 26.1Q15.2 25.6 15.2 22Z" fill="#c4533b" stroke="#14282a" stroke-width="1.2"/>
+  <path d="M2 11.5Q6.4 4.7 16 4.2Q25.2 4.3 30 11.5L18.4 21.5L19.2 23.3L16 24.4L12.8 23.3L13.6 21.5Z" fill="#523b28" stroke="#0c2222" stroke-width="2.1"/>
+  <path fill="url(#paper)" stroke="#f8d391" stroke-width="1.2" d="M2.6 11.6L5.4 8.6L8.4 6.9L12.2 5.4L16 5.2L20 5.4L23.8 6.9L26.8 8.8L29.4 11.6L21.4 18.1Q16 14 10.6 18.1Z"/>
+  <path fill="#a5723d" opacity=".33" d="M5.4 8.8L10.5 17.9L8.5 6.6ZM12 5.5L14.1 16.3L16 5.2ZM20.2 5.4L17.8 16L23.8 6.9ZM26.6 8.5L21.5 17.8L29.4 11.7Z"/>
+  <path fill="#816438" d="M5.3 13.4L9.7 12L12.5 12.5L17.4 9.8L19 11L20 10.4L26.1 13.9L21.4 18Q16 14 10.7 18Z"/>
+  <path fill="#304643" d="M7.3 15L13.1 11.6L16 13.2L17.3 12.4L21.4 14.1L23.7 13L25.9 14.3L21.4 18.5Q16 14.4 10.5 18.3Z"/>
+  <path d="M3 11.5Q8 5.1 16 5.2Q24 5.1 29 11.5M10.6 17.8Q16 13.9 21.4 17.8" fill="none" stroke="#fff1c0" stroke-width="1.1"/>
+  <path fill="none" stroke="#f2bd6a" stroke-width="1.15" d="M2.4 11.8L15.9 22.1L29.6 11.8M12.8 16.5L16 22L19.2 16.5M16 16V21"/>
+  <path d="M13.5 21L16 18.8L18.5 21L16 23.8Z" fill="#ffe8ab" stroke="#4a3524" stroke-width=".75"/>
+  <path d="M17.9 26.5L20 24L22.4 26.8L25.7 28.2L19.1 28Z" fill="#df7651"/>
+</g>
+<!-- 青磬：反翘的瓷口与铃舌，金线束腰 -->
+<g transform="translate(64 0)" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M15 19H17L17 24L20.5 29L15.9 27.8L11.6 29.6L15 24Z" fill="#82bfce" stroke="#0e2427" stroke-width="1.65"/>
+  <path d="M15 25L17 24L16 29Z" fill="#e1efe2"/>
+  <path d="M16 1.8L19 5L17 8H15L13 5Z" fill="#214b59" stroke="#10282b" stroke-width="2.8"/>
+  <path d="M16 2L18.8 5L16 7.4L13.2 5Z" fill="none" stroke="#f3c67f" stroke-width="1.45"/>
+  <path d="M13.2 6.5Q8.5 7.1 8 13.5Q7.5 17.1 4 18.7L5.4 21.4Q15.7 25.9 26.6 21.4L28 18.7Q24.5 17.1 24 13.5Q23.5 7.1 18.8 6.5Z" fill="#142c37" stroke="#0a2025" stroke-width="2.2"/>
+  <path d="M12.9 7.3C6.7 9.2 11.2 15.5 4.9 19.1Q16 16.1 27.1 19.1C20.8 15.5 25.3 9.2 19.1 7.3Z" fill="url(#blue)" stroke="#c1e3df" stroke-width="1"/>
+  <path d="M10.3 10.7Q16 13.6 21.7 10.7L22 13.7L19.5 16L16 13.7L12.5 16L10 13.7Z" fill="#285777"/>
+  <path d="M9.9 11.3L12.5 13.5L16 11.8L19.5 13.5L22.1 11.3" stroke="#ddf4e7" stroke-width="1" fill="none"/>
+  <path d="M12.2 7L19.8 7M5 19.2Q16 15.8 27 19.2" stroke="#f3ce87" stroke-width="1.7" fill="none"/>
+  <path d="M5.8 20.7Q16 24.6 26.2 20.7" stroke="#88c6cf" stroke-width="1.1" fill="none"/>
+  <path d="M13.8 21.9L16 19.2L18.2 21.9L16 25.4Z" fill="#ffe0a1" stroke="#1a363c" stroke-width=".8"/>
+</g>
+<!-- 玉葫芦：双腹、藤叶、朱砂结 -->
+<g transform="translate(96 0)" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M15 8Q15.2 3 10 3L11.3 1.4Q14.4 1 16.7 5.3Q18.2 1.9 24.5 2.8Q23.6 7 17.6 6.4L17.2 9Z" stroke="#112526" stroke-width="1.8" fill="#bddd93"/>
+  <path d="M16.4 5L12 2M17.3 5.6L22 3.7" stroke="#eac078" stroke-width="1.3"/>
+  <path d="M12.2 15.1C6.8 11.2 11.7 5.7 15.9 5.7C21.2 5.5 24.6 11.3 19.9 15.1C29.8 20.4 24.3 29.6 16 29.5C7.7 29.6 2.1 20.5 12.2 15.1Z" fill="url(#jade)" stroke="#0b2423" stroke-width="2.3"/>
+  <path d="M12.4 14.5C7.9 10.3 13 6.2 16 6.7Q19.2 6.7 20.4 9.6M11.8 16Q6.5 19.1 8.1 23.7Q10.4 29.2 16.2 28.3Q22 28.1 23.2 23.1" fill="none" stroke="#d5ebbb" stroke-width="1.15"/>
+  <path d="M9.4 23.8Q13.2 25.8 17.3 21.7Q20.9 17.9 22.8 21.2Q21.8 27 15.3 27.3Q11.4 26.9 9.4 23.8Z" fill="#27725e"/>
+  <path fill="none" stroke="#b7e6b9" stroke-width="1.12" d="M10.5 24.7Q14.6 25.9 17.4 22.8C21 18.4 22.4 24.2 18.8 24.1"/>
+  <path fill="#fff4cf" d="M12.3 11Q12.7 7.8 16 8Q13.8 8.6 12.3 11M10.2 22.4Q9.7 18.6 14.5 17.6Z"/>
+  <path fill="#c75436" stroke="#452b1f" stroke-width="1.1" d="M10.3 13.6Q15.7 15.2 20.6 13.6L22.1 15.8Q16.7 17.8 10 15.9Z"/>
+  <path d="M11 14.2L20.5 15.3L26.7 11L26 14L22.4 15.3Q26.4 16.4 28.6 21L25.5 19L21.6 16Z" fill="#e77b4f" stroke="#7d3827" stroke-width=".6"/>
+  <path d="M18.8 15L21.1 12.6L23.6 15L21.1 17.7Z" fill="#ffcf7e" stroke="#833b29" stroke-width=".6"/>
+</g>
+</svg>
